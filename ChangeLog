@@ -1,5 +1,25 @@
 # ChangeLog
 
+## Experimental Arch packaging - 2026-08-18
+
+The project now has an Arch-style package definition for OniOS and other
+Arch-based systems. The package builds the release binary, installs it as
+`/usr/bin/roustabout`, and puts the MIT license in the standard license
+directory.
+
+- Added a verified-checksum `PKGBUILD` for the published `v0.1.1` archive.
+- Added `Cargo.lock` and aligned all workspace crates with version `0.1.1`.
+- Updated `.gitignore` so the executable workspace keeps its lockfile.
+- Verified the locked local build and test suite.
+- Verified the published source archive builds and passes its tests.
+- Documented OniOS installation, package review commands, and capture
+  permission requirements in the README.
+
+The package itself still needs to be run through `makepkg` and `namcap` on an
+Arch-family host. Those tools are not installed in the current development
+environment, so this branch does not claim that final Arch-native check has
+already passed.
+
 ## v0.1.1 - 2026-08-18
 
 Here is the deal for this release: publishing the same release to GitHub and

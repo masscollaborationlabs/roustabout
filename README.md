@@ -10,6 +10,39 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full design
 (capture engine, protocol dissectors, flow tracking, detection rules, and
 crate layout).
 
+## Arch Linux and OniOS Packaging
+
+The repository includes a PKGBUILD for Arch Linux and Arch-based systems such
+as OniOS. It builds the `x86_64` release package, installs the command as
+`/usr/bin/roustabout`, and installs the MIT license under
+`/usr/share/licenses/roustabout/`.
+
+On OniOS, build and install it from the repository with:
+
+```bash
+makepkg -si
+```
+
+For package review, run:
+
+```bash
+makepkg --printsrcinfo > .SRCINFO
+namcap PKGBUILD
+makepkg
+namcap roustabout-*.pkg.tar.zst
+```
+
+The Rust workspace keeps `Cargo.lock` for reproducible local builds. The
+PKGBUILD currently targets the published `v0.1.1` source archive, which was
+released before that lockfile was added, so its build and test functions use
+Cargo's normal dependency resolution. A future source release that includes
+the lockfile should switch those commands to `--locked`.
+
+Roustabout inspects live network traffic. Depending on the capture method and
+OniOS security policy, running it may require root privileges or capabilities
+such as `CAP_NET_RAW` and `CAP_NET_ADMIN`. The package does not grant those
+permissions automatically.
+
 ## Publishing Releases
 
 The release helper publishes the same release to GitHub and Codeberg, so you
