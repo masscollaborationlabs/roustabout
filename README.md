@@ -1,6 +1,14 @@
 # roustabout
 
-network analysys tool , including packages metrics to ai bots
+Rust network-analysis and anti-spam tool. Captures all server network
+traffic — including SSH, VNC, and RDP client sessions and plain ICMP pings —
+extracts per-flow packet metrics, and detects abusive/spam patterns (port
+scans, brute-force logins, ping/connection floods). Metrics can be fed to
+dashboards, alerting, or AI-based classifier bots.
+
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full design
+(capture engine, protocol dissectors, flow tracking, detection rules, and
+crate layout).
 
 ## License
 
