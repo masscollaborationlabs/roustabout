@@ -1,0 +1,22 @@
+# ChangeLog
+
+## v0.1.1 - 2026-08-18
+
+Here is the deal for this release: publishing the same release to GitHub and
+Codeberg is now a one-command job.
+
+- Added `scripts/publish-release.sh` for creating releases on GitHub and
+  Codeberg.
+- Added positional and `--tag` support, with the latest Git tag used when no
+  tag is supplied.
+- Added release title, notes, notes-file, and target commit options.
+- Added GitHub and Codeberg token lookup through command-line options,
+  environment variables, Git configuration, or hidden prompts.
+- Added automatic owner and repository discovery from the configured remotes,
+  with environment variable overrides when needed.
+- Added command checks and clear errors for missing tools, remotes, tokens,
+  notes files, and invalid arguments.
+- Added README documentation for the release workflow and script options.
+
+That is the whole story: fewer manual release steps, the same release notes on
+both forges, and no nonsense around the credentials.

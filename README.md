@@ -10,6 +10,36 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full design
 (capture engine, protocol dissectors, flow tracking, detection rules, and
 crate layout).
 
+## Publishing Releases
+
+The release helper publishes the same release to GitHub and Codeberg, so you
+can handle both forges in one shot instead of doing the same job twice:
+
+```bash
+./scripts/publish-release.sh --tag v0.1.1 --notes-file ChangeLog
+```
+
+The script can also take a positional tag, a release title, inline notes, or a
+target branch or commit:
+
+```bash
+./scripts/publish-release.sh v0.1.1 \
+	--name "Roustabout v0.1.1" \
+	--notes-file ChangeLog \
+	--target master
+```
+
+Tokens are read, in order, from command-line options, environment variables,
+Git configuration, or a hidden terminal prompt. Set `GITHUB_TOKEN` and
+`CODEBERG_TOKEN` for a clean non-interactive run. The script discovers the
+repository owners and names from the `github` and `codeberg` remotes, with
+`GITHUB_OWNER`, `GITHUB_REPO`, `CODEBERG_OWNER`, and `CODEBERG_REPO` available
+as overrides. Check `./scripts/publish-release.sh --help` for the full list of
+options.
+
+That is the setup: one command, both release pages, and no running around
+between browser tabs.
+
 ## License
 
 MIT License
