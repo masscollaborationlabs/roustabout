@@ -1,5 +1,18 @@
 # ChangeLog
 
+## v0.1.2 - 2026-08-19
+
+Release publishing now covers the full set of project mirrors. The same
+release can be sent to GitHub, Codeberg, the Mass Collaboration Labs GitLab
+project, and the OniOS GitLab package repository.
+
+- Added GitLab API release creation for both configured GitLab projects.
+- Added shared GitLab token lookup through command-line, environment, or Git
+  configuration values.
+- Added GitLab project discovery from the `gitlab` and `onixos` remotes.
+- Updated release documentation and examples for `v0.1.2`.
+- Bumped all workspace crates and the Arch package to `0.1.2`.
+
 ## Experimental Arch packaging - 2026-08-18
 
 The project now has an Arch-style package definition for OniOS and other

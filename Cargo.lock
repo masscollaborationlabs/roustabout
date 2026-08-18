@@ -310,7 +310,7 @@ checksum = "d6f6ff9a378485b298a5286656da665ba74413d36db0979633275d2e708145d4"
 
 [[package]]
 name = "roustabout-capture"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "pnet",
  "roustabout-core",
@@ -319,7 +319,7 @@ dependencies = [
 
 [[package]]
 name = "roustabout-cli"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "clap",
  "roustabout-capture",
@@ -333,7 +333,7 @@ dependencies = [
 
 [[package]]
 name = "roustabout-core"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "serde",
  "serde_json",
@@ -341,7 +341,7 @@ dependencies = [
 
 [[package]]
 name = "roustabout-detect"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "roustabout-core",
  "serde",
@@ -350,7 +350,7 @@ dependencies = [
 
 [[package]]
 name = "roustabout-flow"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "roustabout-core",
  "stdext",
@@ -358,7 +358,7 @@ dependencies = [
 
 [[package]]
 name = "roustabout-metrics"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "roustabout-core",
  "serde",
@@ -367,14 +367,14 @@ dependencies = [
 
 [[package]]
 name = "roustabout-proto"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "roustabout-core",
 ]
 
 [[package]]
 name = "roustabout-respond"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "roustabout-detect",
  "serde",

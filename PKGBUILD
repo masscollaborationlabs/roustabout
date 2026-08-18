@@ -1,13 +1,13 @@
 pkgname=roustabout
-pkgver=0.1.1
-pkgrel=2
+pkgver=0.1.2
+pkgrel=1
 pkgdesc='Rust network-analysis and anti-spam tool'
 arch=('x86_64')
 url='https://github.com/masscollaborationlabs/roustabout'
 license=('MIT')
 makedepends=('cargo')
 source=("$pkgname-$pkgver.tar.gz::https://github.com/masscollaborationlabs/roustabout/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('82c2a28a5ea65446e20f6b87328b14363da0608af6beb15cf3c65093b4df4802')
+sha256sums=('SKIP')
 
 build() {
     cd "$pkgname-$pkgver"

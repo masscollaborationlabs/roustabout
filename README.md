@@ -49,26 +49,26 @@ The release helper publishes the same release to GitHub and Codeberg, so you
 can handle both forges in one shot instead of doing the same job twice:
 
 ```bash
-./scripts/publish-release.sh --tag v0.1.1 --notes-file ChangeLog
+./scripts/publish-release.sh --tag v0.1.2 --notes-file ChangeLog
 ```
 
 The script can also take a positional tag, a release title, inline notes, or a
 target branch or commit:
 
 ```bash
-./scripts/publish-release.sh v0.1.1 \
-	--name "Roustabout v0.1.1" \
+./scripts/publish-release.sh v0.1.2 \
+	--name "Roustabout v0.1.2" \
 	--notes-file ChangeLog \
 	--target master
 ```
 
 Tokens are read, in order, from command-line options, environment variables,
-Git configuration, or a hidden terminal prompt. Set `GITHUB_TOKEN` and
-`CODEBERG_TOKEN` for a clean non-interactive run. The script discovers the
-repository owners and names from the `github` and `codeberg` remotes, with
-`GITHUB_OWNER`, `GITHUB_REPO`, `CODEBERG_OWNER`, and `CODEBERG_REPO` available
-as overrides. Check `./scripts/publish-release.sh --help` for the full list of
-options.
+git configuration, or a hidden terminal prompt. Set `GITHUB_TOKEN`,
+`CODEBERG_TOKEN`, and `GITLAB_TOKEN` for a clean non-interactive run. The
+script discovers repository owners and names from the `github`, `codeberg`,
+`gitlab`, and `onixos` remotes, with environment-variable overrides available
+for all four destinations. Check `./scripts/publish-release.sh --help` for the
+full list of options.
 
 That is the setup: one command, both release pages, and no running around
 between browser tabs.
