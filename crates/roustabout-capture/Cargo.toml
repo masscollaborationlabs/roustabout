@@ -1,0 +1,9 @@
+[package]
+name = "roustabout-capture"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+roustabout-core = { path = "../roustabout-core" }
+pnet = "0.34"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }

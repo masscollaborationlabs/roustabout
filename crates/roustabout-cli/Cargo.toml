@@ -1,0 +1,14 @@
+[package]
+name = "roustabout-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+roustabout-core = { path = "../roustabout-core" }
+roustabout-capture = { path = "../roustabout-capture" }
+roustabout-proto = { path = "../roustabout-proto" }
+roustabout-flow = { path = "../roustabout-flow" }
+roustabout-metrics = { path = "../roustabout-metrics" }
+roustabout-detect = { path = "../roustabout-detect" }
+roustabout-respond = { path = "../roustabout-respond" }
+clap = { version = "4.5", features = ["derive"] }

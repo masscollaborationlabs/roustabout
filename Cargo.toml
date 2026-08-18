@@ -1,0 +1,12 @@
+[workspace]
+members = [
+  "crates/roustabout-core",
+  "crates/roustabout-capture",
+  "crates/roustabout-proto",
+  "crates/roustabout-flow",
+  "crates/roustabout-metrics",
+  "crates/roustabout-detect",
+  "crates/roustabout-respond",
+  "crates/roustabout-cli",
+]
+resolver = "2"

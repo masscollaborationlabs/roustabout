@@ -1,0 +1,8 @@
+[package]
+name = "roustabout-flow"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+roustabout-core = { path = "../roustabout-core" }
+stdext = "0.3"
